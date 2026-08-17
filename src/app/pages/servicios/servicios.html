@@ -1,1 +1,82 @@
-<p>servicios works!</p>
+<h2>Agendamiento de Servicios</h2>
+
+<form [formGroup]="formulario" (ngSubmit)="guardar()">
+
+    <p>
+    <label>Placa:</label><br>
+    <input type="text" formControlName="placa" placeholder="AAA-2343">
+    </p>
+
+    @if (formulario.get('placa')?.touched && formulario.get('placa')?.invalid) {
+    <p>La placa debe tener el formato AAA-2343.</p>
+    }
+
+    <p>
+    <label>Propietario:</label><br>
+    <input type="text" formControlName="propietario">
+    </p>
+
+    <p>
+    <label>Fecha de cita:</label><br>
+    <input type="date" formControlName="fecha">
+    </p>
+
+    <p>
+    <label>Tipo de servicio:</label><br>
+    <select formControlName="servicio">
+        <option value="">Seleccione</option>
+        <option value="mantenimiento">Mantenimiento</option>
+        <option value="diagnostico">Diagnóstico</option>
+        <option value="reparacion">Reparación</option>
+    </select>
+    </p>
+
+    @if (formulario.value.servicio === 'mantenimiento') {
+    <p>
+        <label>Kilometraje:</label><br>
+        <input type="number" formControlName="kilometraje">
+    </p>
+    }
+
+    @if (formulario.value.servicio === 'diagnostico') {
+    <p>
+        <label>Problema del vehículo:</label><br>
+        <input type="text" formControlName="problema">
+    </p>
+    }
+
+    @if (formulario.value.servicio === 'reparacion') {
+    <p>
+        <label>Reparación requerida:</label><br>
+        <input type="text" formControlName="reparacion">
+    </p>
+    }
+
+    <h3>Piezas</h3>
+
+    <label>
+    <input type="checkbox" formControlName="aceite">
+    Aceite ($25)
+    </label>
+
+    <br>
+
+    <label>
+    <input type="checkbox" formControlName="filtro">
+    Filtro ($15)
+    </label>
+
+    <br>
+
+    <label>
+    <input type="checkbox" formControlName="frenos">
+    Frenos ($40)
+    </label>
+
+    <h3>Costo estimado: ${{ costo }}</h3>
+
+    <button type="submit">Registrar vehículo</button>
+
+</form>
+
+<p>{{ mensaje }}</p>

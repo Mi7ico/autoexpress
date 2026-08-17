@@ -1,0 +1,19 @@
+{
+  "vehiculos": [
+    {
+      "placa": "PBO-0695",
+      "propietario": "Luis Burneo",
+      "fecha": "2026-08-18",
+      "servicio": "mantenimiento",
+      "detalle": "Kilometraje: 219998",
+      "piezas": [
+        "Aceite",
+        "Filtro"
+      ],
+      "estado": "finalizado",
+      "costo": 90,
+      "id": "NynbHm3pZdE"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

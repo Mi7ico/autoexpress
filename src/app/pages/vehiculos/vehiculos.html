@@ -1,1 +1,29 @@
-<p>vehiculos works!</p>
+<h2>Vehículos Registrados</h2>
+
+<p>{{ mensaje }}</p>
+
+@for (vehiculo of vehiculos; track vehiculo.id) {
+
+    <hr>
+
+    <h3>{{ vehiculo.placa }}</h3>
+
+    <p><strong>Propietario:</strong> {{ vehiculo.propietario }}</p>
+    <p><strong>Servicio:</strong> {{ vehiculo.servicio }}</p>
+    <p><strong>Detalle:</strong> {{ vehiculo.detalle }}</p>
+    <p><strong>Estado:</strong> {{ vehiculo.estado }}</p>
+    <p><strong>Costo:</strong> ${{ vehiculo.costo }}</p>
+
+    <button (click)="cambiarEstado(vehiculo)">
+    Cambiar estado
+    </button>
+
+    <button (click)="eliminar(vehiculo)">
+    Eliminar
+    </button>
+
+} @empty {
+
+    <p>No existen vehículos registrados.</p>
+
+}

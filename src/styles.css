@@ -1,1 +1,74 @@
-/* You can add global styles to this file, and also import other style files */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #eef2f5;
+    color: #222;
+}
+
+app-root > h1 {
+    margin: 0;
+    padding: 22px 35px;
+    background: #1f3c5b;
+    color: white;
+}
+
+nav {
+    background: #2d5f88;
+    padding: 14px 35px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 22px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+h2 {
+    color: #1f3c5b;
+}
+
+app-home,
+app-servicios,
+app-vehiculos,
+app-contacto {
+    display: block;
+    background: white;
+    margin: 25px auto;
+    padding: 25px;
+    width: 90%;
+    max-width: 1000px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+input,
+select {
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+}
+
+button {
+    background: #2d5f88;
+    color: white;
+    border: none;
+    padding: 9px 15px;
+    margin: 5px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1f3c5b;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #ddd;
+}
